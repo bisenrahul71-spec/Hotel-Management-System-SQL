@@ -2,9 +2,6 @@
 -- Topic Hotel Management System
 
 -- Rahul Bisen   92
--- Pooja Nair    87
--- Sunanda Karmakar  113
--- Harsh Banjan  143
 -- ----------------------------------------------------------------
 
 DROP DATABASE IF EXISTS Guest;
